@@ -56,13 +56,13 @@ chat-mini/
 
 ```bash
 javac *.java
-
-2. 启动服务器
+'''
+###2. 启动服务器
 '''bash
 java Server
 '''
 服务器将在 8888 端口监听连接。
-3. 启动客户端
+###3. 启动客户端
 每个用户分别运行：
 '''bash
 java LoginFrame
