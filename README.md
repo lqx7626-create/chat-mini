@@ -19,7 +19,7 @@
 
 ## 项目结构
 
-'''
+```
 chat-mini/
 ├── README.md
 ├── Server.java          # 服务端入口，监听 8888 端口
@@ -31,7 +31,7 @@ chat-mini/
 ├── ChatMessage.java     # 消息对象（当前未实际使用）
 ├── MessageType.java     # 协议类型枚举（当前未实际使用）
 └── MessageListener.java # 网络层与 UI 解耦的回调接口
-'''
+```
 
 ## 通信协议
 
@@ -56,17 +56,17 @@ chat-mini/
 
 ```bash
 javac *.java
-'''
+```
 ###2. 启动服务器
-'''bash
+```bash
 java Server
-'''
+```
 服务器将在 8888 端口监听连接。
 ###3. 启动客户端
 每个用户分别运行：
-'''bash
+```bash
 java LoginFrame
-'''
+```
 在登录窗口输入用户名并点击登录，成功后进入聊天主界面。
 ###4. 开始聊天
 
